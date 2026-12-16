@@ -738,6 +738,10 @@ img { max-width: 100%; display: block; }
 .review-body h2:first-child { padding-top: 0; border-top: none; margin-top: 0; }
 .review-body h2:first-child::before { display: none; }
 .review-body p { margin-bottom: 20px; }
+.review-figure { margin: 8px 0 28px; }
+.review-figure img { display: block; width: 100%; height: auto; border-radius: 4px; border: 1px solid var(--color-border); }
+.review-figure.portrait img { max-width: 400px; margin: 0 auto; }
+.review-figure figcaption { font-family: var(--font-sans); font-size: 13px; line-height: 1.5; color: var(--color-text-muted); margin-top: 10px; }
 .review-body p:first-of-type::first-letter {
   font-family: var(--font-display);
   font-size: 72px;
