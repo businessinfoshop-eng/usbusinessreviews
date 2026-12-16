@@ -914,6 +914,7 @@ img { max-width: 100%; display: block; }
 }
 .score-big-max { font-family: var(--font-display); font-size: 24px; color: var(--color-text-light); font-weight: 400; }
 .score-stars-big { margin: 16px 0 12px; color: var(--gold); font-size: 22px; letter-spacing: 5px; }
+.score-stars-big .dim, .review-stars .dim, .rating-stars .dim { color: var(--color-border-dark, #D4D0C5); }
 .score-label-bottom {
   font-family: var(--font-mono);
   font-size: 10px;
